@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+    <model name="multi_ranger">
+        <link name="multi_ranger">
+            <inertial>
+                <mass>0.005</mass>
+                <inertia>
+                    <ixx>8.33e-06</ixx><ixy>0</ixy><ixz>0</ixz>
+                    <iyy>8.33e-06</iyy><iyz>0</iyz><izz>8.33e-06</izz>
+                </inertia>
+            </inertial>
+            <sensor name="gpu_ray" type="gpu_ray">
+                <update_rate>10</update_rate>
+                <lidar>
+                    <scan>
+                        <horizontal>
+                            <samples>5</samples>
+                            <resolution>1</resolution>
+                            <min_angle>-3.14159265</min_angle>
+                            <max_angle>3.14159265</max_angle>
+                        </horizontal>
+                    </scan>
+                    <range>
+                        <min>0.02</min>
+                        <max>4.0</max>
+                        <resolution>0.001</resolution>
+                    </range>
+                    <noise>
+                        <type>gaussian</type>
+                        <mean>0</mean>
+                        <stddev>0.01</stddev>
+                    </noise>
+                </lidar>
+            </sensor>
+        </link>
+        <frame name="mount_point"/>
+    </model>
+</sdf>
