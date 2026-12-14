@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the following article."
+title: "Exploring Unstructured Environments using Minimal Sensing on Cooperative Nano-Drones"
+type: software
+authors:
+  - family-names: Arias-Perez
+    given-names: Pedro
+  - family-names: Gautam
+    given-names: Alvika
+  - family-names: Fernandez-Cortizas
+    given-names: Miguel
+  - family-names: Perez-Saura
+    given-names: David
+  - family-names: Saripalli
+    given-names: Srikanth
+  - family-names: Campoy
+    given-names: Pascual
+repository-code: "https://github.com/pariaspe/minimal_sensing_exploration"
+license: "BSD-3-Clause"
+preferred-citation:
+  type: article
+  title: "Exploring Unstructured Environments using Minimal Sensing on Cooperative Nano-Drones"
+  authors:
+    - family-names: Arias-Perez
+      given-names: Pedro
+    - family-names: Gautam
+      given-names: Alvika
+    - family-names: Fernandez-Cortizas
+      given-names: Miguel
+    - family-names: Perez-Saura
+      given-names: David
+    - family-names: Saripalli
+      given-names: Srikanth
+    - family-names: Campoy
+      given-names: Pascual
+  journal: "IEEE Robotics and Automation Letters"
+  volume: 9
+  issue: 12
+  start: 11202
+  end: 11209
+  year: 2024
+  publisher:
+    name: "IEEE"
+  doi: "10.1109/LRA.2024.3486212"
